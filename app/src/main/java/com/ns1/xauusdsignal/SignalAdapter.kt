@@ -58,25 +58,43 @@ class SignalAdapter : ListAdapter<Signal, RecyclerView.ViewHolder>(SignalDiffCal
             super.submitList(signals)
             return
         }
-        val processedList = mutableListOf<Signal>()
+        // Banner antes do primeiro sinal (suave para novatos), depois intercalado:
+        // sinal, sinal, grande, sinal, sinal, banner...
+        val ordered = mutableListOf<Signal>()
         var signalCount = 0
-        for (signal in signals) {
-            if (signal.itemType == "SIGNAL") {
-                if (signalCount % 2 == 0) {
-                    val adType = if ((signalCount / 2) % 2 == 0) "BANNER_AD" else "NATIVE_AD"
-                    processedList.add(
-                        Signal(
-                            id = -1000 - signalCount,
-                            itemType = adType,
-                            timestamp = signal.timestamp
-                        )
-                    )
-                }
-                signalCount++
-            }
-            processedList.add(signal)
+        var adCount = 0
+        val first = signals.firstOrNull { it.itemType == "SIGNAL" }
+        if (first != null) {
+            ordered.add(
+                Signal(
+                    id = -1000 - adCount,
+                    itemType = "BANNER_AD",
+                    timestamp = first.timestamp
+                )
+            )
+            adCount++
         }
-        super.submitList(processedList)
+        for (signal in signals) {
+            if (signal.itemType != "SIGNAL") {
+                ordered.add(signal)
+                continue
+            }
+            ordered.add(signal)
+            signalCount++
+            if (signalCount % 2 == 0) {
+                // Alterna: grande (pares 2, 6, 10...) | banner (pares 4, 8, 12...)
+                val adType = if ((signalCount / 2) % 2 == 1) "NATIVE_AD" else "BANNER_AD"
+                ordered.add(
+                    Signal(
+                        id = -1000 - adCount,
+                        itemType = adType,
+                        timestamp = signal.timestamp
+                    )
+                )
+                adCount++
+            }
+        }
+        super.submitList(ordered)
     }
 
     override fun getItemViewType(position: Int): Int {

@@ -31,16 +31,19 @@ object AdManager {
     // IDs diretos do SDK (Banner2, Intersticial2, etc.) têm prioridade.
     // IDs de mediação terceirizada ficam como fallback (retornam 403 quando chamados direto).
     val BANNER_IDS = listOf(
-        "ca-app-pub-3380672599204117/9237241089",  // Banner2 - SDK direto (prioritário)
+        "ca-app-pub-3380672599204117/6447678485",  // Banner Elite (novo, 29/12)
+        "ca-app-pub-3380672599204117/9237241089",  // Banner2 - SDK direto
         "ca-app-pub-3380672599204117/6429594433"   // Banner - mediação (fallback)
     )
     val INTERSTITIAL_IDS = listOf(
-        "ca-app-pub-3380672599204117/6611077747",  // Intersticial2 - SDK direto (prioritário)
+        "ca-app-pub-3380672599204117/1691009978",  // Interstitial Elite (novo, 29/12)
+        "ca-app-pub-3380672599204117/6611077747",  // Intersticial2 - SDK direto
         "ca-app-pub-3380672599204117/5982494570",  // Intersticial - SDK direto
         "ca-app-pub-3380672599204117/1177267756"   // Intersticial - mediação (fallback)
     )
     val REWARDED_IDS = listOf(
-        "ca-app-pub-3380672599204117/1177724607",  // Premiado2 - SDK direto (prioritário)
+        "ca-app-pub-3380672599204117/6554179212",  // Premiado Elite (novo, 29/12)
+        "ca-app-pub-3380672599204117/1177724607",  // Premiado2 - SDK direto
         "ca-app-pub-3380672599204117/8349180764"   // Premiado - mediação (fallback)
     )
     val REWARDED_INTERSTITIAL_IDS = listOf(
@@ -48,16 +51,19 @@ object AdManager {
         "ca-app-pub-3380672599204117/6294319916"
     )
     val NATIVE_IDS = listOf(
-        "ca-app-pub-3380672599204117/4462363491",  // Nativo avançado2 - SDK direto (prioritário)
+        "ca-app-pub-3380672599204117/8256418328",  // Nativo Elite (novo, 29/12)
+        "ca-app-pub-3380672599204117/4462363491",  // Nativo avançado2 - SDK direto
         "ca-app-pub-3380672599204117/5711031837"   // Nativo avançado - mediação (fallback)
     )
-    val APP_OPEN_IDS = listOf<String>()
+    val APP_OPEN_IDS = listOf(
+        "ca-app-pub-3380672599204117/3004091642"   // Abertura Elite (novo, 29/12)
+    )
 
-    const val AD_UNIT_BANNER = "ca-app-pub-3380672599204117/9237241089"
-    const val AD_UNIT_NATIVE = "ca-app-pub-3380672599204117/4462363491"
+    const val AD_UNIT_BANNER = "ca-app-pub-3380672599204117/6447678485"
+    const val AD_UNIT_NATIVE = "ca-app-pub-3380672599204117/8256418328"
 
     // Flag mestre para ativar/desativar anúncios no projeto
-    const val ADS_ENABLED = false
+    const val ADS_ENABLED = true
 
     var isInitialized: Boolean = false
         private set
@@ -202,7 +208,22 @@ object AdManager {
         )
     }
 
-    fun showAppOpenIfAvailable(activity: Activity) {
+    fun hasAppOpenAd(): Boolean = isAppOpenAdAvailable()
+
+    fun showAppOpenIfAvailable(activity: Activity, onAdClosed: () -> Unit = {}) {
+        if (!ADS_ENABLED) { onAdClosed(); return }
+        if (isAppOpenAdAvailable()) {
+            appOpenAd?.show(activity)
+            appOpenAd = null
+            preloadAppOpen(activity.applicationContext, 0)
+            onAdClosed()
+        } else {
+            preloadAppOpen(activity.applicationContext, 0)
+            onAdClosed()
+        }
+    }
+
+    private fun showAppOpenIfAvailableOriginal(activity: Activity) {
         if (isAppOpenAdAvailable()) {
             appOpenAd?.show(activity)
             appOpenAd = null

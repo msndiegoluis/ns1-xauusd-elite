@@ -168,10 +168,16 @@ class MainActivity : AppCompatActivity() {
             intent.removeExtra("gcm.message_id")
 
             if (AdManager.isInitialized) {
-                AdManager.showNotificationInterstitial(this) {
+                // Anúncio de abertura de app primeiro; se não estiver pronto, interstitial
+                val finishAction = {
                     if (!signalId.isNullOrBlank()) {
                         scrollToSignal(signalId)
                     }
+                }
+                if (AdManager.hasAppOpenAd()) {
+                    AdManager.showAppOpenIfAvailable(this, finishAction)
+                } else {
+                    AdManager.showNotificationInterstitial(this, finishAction)
                 }
             } else {
                 pendingNotificationAd = true
