@@ -1,0 +1,31 @@
+# Segredos — NUNCA subir (cópias em ~/Documentos/NS1-SEGREDOS e SSD externo)
+*adminsdk*.json
+*.jks
+*.keystore
+local.properties
+keystore.properties
+
+# Build
+build/
+.gradle/
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+release/
+
+# Outros
+*.zip
+.DS_Store
+*.log
+*adminsdk*.json
+xauusd-elite-*.json
+__pycache__/

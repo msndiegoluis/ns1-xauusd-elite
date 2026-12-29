@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_tutorial"
+        android:icon="@drawable/ic_radar_outlined"
+        android:title="@string/action_tutorial" />
+
+    <item
+        android:id="@+id/action_share"
+        android:icon="@drawable/ic_share_outlined"
+        android:title="@string/action_share" />
+
+    <item
+        android:id="@+id/action_rate"
+        android:icon="@drawable/ic_rate_outlined"
+        android:title="@string/action_rate" />
+
+    <item
+        android:id="@+id/action_language"
+        android:icon="@drawable/ic_language_outlined"
+        android:title="@string/action_language" />
+
+    <item
+        android:id="@+id/action_support"
+        android:icon="@drawable/ic_star_outlined"
+        android:title="@string/action_support" />
+
+</menu>

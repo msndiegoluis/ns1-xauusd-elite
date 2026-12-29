@@ -1,0 +1,5 @@
+- `[x]` Update `AdManager.kt` with correct AdMob IDs and failover order (Mediation -> Standard).
+- `[x]` Update `ImFeelingLuckyActivity.kt` with the new AdMob IDs.
+- `[x]` Run Gradle Sync to ensure project consistency.
+- `[x]` Build the project to verify changes.
+- `[x]` Create walkthrough.

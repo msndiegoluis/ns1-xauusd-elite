@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">XAUUSD Elite</string>
+    <string name="waiting_title">Aguardando o Primeiro Sinal…</string>
+    <string name="waiting_message">Não se preocupe, está tudo funcionando corretamente. Quando o primeiro sinal chegar, iremos notificá-lo com som e vibração.</string>
+    <string name="signal_details_format">Entrada: %1$s | TP: %2$s | SL: %3$s</string>
+    <string name="signal_result_format">%1$s: %2$s pontos</string>
+    <string name="copy_signal">Copiar Sinal</string>
+    <string name="signal_copied">Sinal copiado!</string>
+    <string name="entry">Entrada</string>
+    <string name="take_profit">Take Profit</string>
+    <string name="stop_loss">Stop Loss</string>
+    <string name="signal_copy_format">🚨 SINAL %1$s %2$s\n📥 Entrada: %3$s\n🎯 TP: %4$s\n🛑 SL: %5$s</string>
+    <string name="signal_title_format">%1$s · %2$s</string>
+    <string name="entry_label">Entrada: </string>
+    <string name="tp_label">Take Profit: </string>
+    <string name="sl_label">Stop Loss: </string>
+
+    <string name="status_tp1">TP1 ATINGIDO</string>
+    <string name="status_tp2">TP2 ATINGIDO</string>
+    <string name="status_tp3">TP3 ATINGIDO</string>
+    <string name="status_sp">SP ATINGIDO</string>
+    <string name="status_closed">ENCERRADO</string>
+    <string name="profit_loss_label">Lucro / Prejuízo</string>
+
+    <!-- Notifications -->
+    <string name="notif_open_title">Novo Sinal: %1$s %2$s</string>
+    <string name="notif_open_body">Entrada: %1$s | TP: %2$s | SL: %3$s</string>
+    <string name="notif_close_title">Sinal Encerrado: %1$s</string>
+    <string name="notif_close_body">Status: %1$s | Pontos: %2$s</string>
+    <string name="notif_system_alert">Alerta do Sistema</string>
+
+    <string name="action_clear">Limpar Tudo</string>
+    <string name="action_share">Compartilhar App</string>
+    <string name="action_partners">Parceiros</string>
+    <string name="action_lucky">Receber Sinais Premium</string>
+    <string name="action_rate">Avaliar App</string>
+    <string name="action_language">Idioma</string>
+    <string name="action_support">Apoiar o App (Anúncios)</string>
+    <string name="share_app_text">Confira este app!\n%1$s</string>
+    <string name="share_app_title">Compartilhar App Via</string>
+    <string name="dialog_select_language">Selecionar Idioma</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="language_english">English</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="premium_unlocked_message">Sucesso! Você agora receberá sinais premium junto com nossos sinais padrão.</string>
+    <string name="desc_searching_signals">Buscando novos sinais de trading</string>
+    <string name="premium_unlocking_status">Desbloqueando Sinais Premium (%1$d/%2$d)...</string>
+    <string name="premium_unlocking_description">Por favor, assista a %1$d anúncios para receber sinais premium diretamente no seu aplicativo.</string>
+    <string name="premium_signal_title">Sinal Premium</string>
+
+    <!-- Real-time Prices -->
+    <string name="price_buy">COMPRA</string>
+    <string name="price_sell">VENDA</string>
+    <string name="price_high">Máxima: %1$s</string>
+    <string name="price_low">Mínima: %1$s</string>
+    <string name="price_xau_name">Ouro / Dólar Americano</string>
+    <string name="price_btc_name">Bitcoin / Dólar Americano</string>
+
+    <!-- Rate Dialog -->
+    <string name="rate_dialog_title">Gostando do XAUUSD Elite?</string>
+    <string name="rate_dialog_message">Se você gosta do nosso app, por favor, avalie com 5 estrelas na Play Store. Isso nos ajuda muito!</string>
+    <string name="rate_dialog_ok">Avaliar 5 Estrelas</string>
+    <string name="rate_dialog_later">Depois</string>
+    <string name="rate_dialog_never">Não, obrigado</string>
+
+    <!-- Tutorial Dialog -->
+    <string name="action_tutorial">Como Funciona &amp; Tutorial</string>
+    <string name="tutorial_title">Como Funcionam os Sinais e o Score</string>
+    <string name="tutorial_signals_header">📊 Guia de Sinais de Trading</string>
+    <string name="tutorial_signals_desc">Os sinais chegam automaticamente dos traders da equipe. Cada sinal contém o Ativo (ex: XAUUSD), Ação (COMPRA/VENDA), Preço de Entrada, Stop Loss (SL) e até 5 alvos de Take Profit (TP). Conforme o preço atinge cada alvo, você recebe atualizações em tempo real!</string>
+    <string name="tutorial_score_header">⭐ Guia do Score de Confiabilidade</string>
+    <string name="tutorial_score_desc">O Score (0 a 100) é calculado dinamicamente rastreando o histórico real de acertos (taxa de vitória) de cada trader da equipe no MetaTrader 5:\n\n• 90–100: ★ Excelente Qualidade\n• 75–89: ★ Alta Qualidade\n• 60–74: ★ Qualidade Moderada\n• &lt;60: Qualidade de Risco</string>
+    <string name="tutorial_close">Entendido</string>
+    <string name="trader_format">Trader: %s</string>
+</resources>

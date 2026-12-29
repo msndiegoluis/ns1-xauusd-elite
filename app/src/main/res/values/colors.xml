@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TEMA BLACK & GOLD VIP -->
+    <color name="signal_primary">#FFA000</color>        <!-- Dourado / Laranja Dourado Principal -->
+    <color name="signal_primary_dark">#FF8F00</color>   <!-- Dourado Escuro -->
+    <color name="signal_background">#000000</color>     <!-- Fundo Preto Puro -->
+    <color name="signal_card">#000000</color>           <!-- Card Preto Puro -->
+    <color name="signal_card_stroke">#FFA000</color>    <!-- Borda Dourada do Card -->
+    <color name="signal_text">#FFFFFF</color>           <!-- Texto Branco Puro -->
+    <color name="signal_text_secondary">#888888</color> <!-- Texto Secundário Cinza -->
+    <color name="signal_white">#FFFFFF</color>
+
+    <color name="signal_gain">#00E676</color>           <!-- GAIN / TP HIT -->
+    <color name="signal_loss">#FF3B30</color>           <!-- LOSS / SL HIT -->
+
+    <color name="buy_background">#000000</color>
+    <color name="buy_text">#00E676</color>
+    <color name="sell_background">#000000</color>
+    <color name="sell_text">#FF3B30</color>
+
+    <!-- Cores para os cards de mensagem -->
+    <color name="message_card">#111111</color>
+    <color name="message_text">#FFFFFF</color>
+</resources>

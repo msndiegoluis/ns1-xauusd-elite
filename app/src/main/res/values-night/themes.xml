@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.SignalFX" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/signal_primary</item>
+        <item name="colorPrimaryVariant">@color/signal_primary_dark</item>
+        <item name="colorOnPrimary">@color/signal_white</item>
+        
+        <!-- Fundo preto puro -->
+        <item name="android:colorBackground">@color/signal_background</item>
+
+        <!-- BARRA DE STATUS E NAVEGAÇÃO TRANSPARENTE / PRETA COM ÍCONES CLAROS -->
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- PopupMenu Styles -->
+        <item name="popupMenuStyle">@style/Widget.SignalFX.PopupMenu</item>
+        <item name="listPopupWindowStyle">@style/Widget.SignalFX.ListPopupWindow</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+</resources>

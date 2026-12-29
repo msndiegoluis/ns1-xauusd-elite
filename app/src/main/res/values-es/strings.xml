@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">XAUUSD Elite</string>
+    <string name="waiting_title">Esperando la Primera Señal…</string>
+    <string name="waiting_message">No te preocupes, todo funciona correctamente. Cuando llegue la primera señal, te notificaremos con sonido y vibración.</string>
+    <string name="signal_details_format">Entrada: %1$s | TP: %2$s | SL: %3$s</string>
+    <string name="signal_result_format">%1$s: %2$s puntos</string>
+    <string name="copy_signal">Copiar Señal</string>
+    <string name="signal_copied">¡Señal copiada!</string>
+    <string name="entry">Entrada</string>
+    <string name="take_profit">Take Profit</string>
+    <string name="stop_loss">Stop Loss</string>
+    <string name="signal_copy_format">🚨 SEÑAL %1$s %2$s\n📥 Entrada: %3$s\n🎯 TP: %4$s\n🛑 SL: %5$s</string>
+    <string name="signal_title_format">%1$s · %2$s</string>
+    <string name="entry_label">Entrada: </string>
+    <string name="tp_label">Take Profit: </string>
+    <string name="sl_label">Stop Loss: </string>
+
+    <string name="status_tp1">TP1 ALCANZADO</string>
+    <string name="status_tp2">TP2 ALCANZADO</string>
+    <string name="status_tp3">TP3 ALCANZADO</string>
+    <string name="status_sp">SP ALCANZADO</string>
+    <string name="status_closed">CERRADO</string>
+    <string name="profit_loss_label">Ganancia / Pérdida</string>
+
+    <!-- Notifications -->
+    <string name="notif_open_title">Nueva Señal: %1$s %2$s</string>
+    <string name="notif_open_body">Entrada: %1$s | TP: %2$s | SL: %3$s</string>
+    <string name="notif_close_title">Señal Cerrada: %1$s</string>
+    <string name="notif_close_body">Estado: %1$s | Puntos: %2$s</string>
+    <string name="notif_system_alert">Alerta del Sistema</string>
+
+    <string name="action_clear">Limpiar Todo</string>
+    <string name="action_share">Compartir App</string>
+    <string name="action_partners">Socios</string>
+    <string name="action_lucky">Señales Premium</string>
+    <string name="action_rate">Calificar App</string>
+    <string name="action_language">Idioma</string>
+    <string name="share_app_text">¡Echa un vistazo a esta app!\n%1$s</string>
+    <string name="share_app_title">Compartir App Vía</string>
+    <string name="dialog_select_language">Seleccionar Idioma</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="language_english">English</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="premium_unlocked_message">¡Éxito! Ahora recibirás señales premium junto con nuestras señales estándar.</string>
+    <string name="desc_searching_signals">Buscando nuevas señales de trading</string>
+    <string name="premium_unlocking_status">Desbloqueando Señales Premium (%1$d/%2$d)...</string>
+    <string name="premium_unlocking_description">Por favor, asiste a %1$d anuncios para recibir señales premium directamente en tu aplicación.</string>
+    <string name="premium_signal_title">Señal Premium</string>
+
+    <!-- Real-time Prices -->
+    <string name="price_buy">COMPRA</string>
+    <string name="price_sell">VENTA</string>
+    <string name="price_high">Máxima: %1$s</string>
+    <string name="price_low">Mínima: %1$s</string>
+    <string name="price_xau_name">Oro / Dólar Americano</string>
+    <string name="price_btc_name">Bitcoin / Dólar Americano</string>
+
+    <!-- Rate Dialog -->
+    <string name="rate_dialog_title">¿Te gusta XAUUSD Elite?</string>
+    <string name="rate_dialog_message">Si te gusta nuestra aplicación, califícala con 5 estrellas en Play Store. ¡Nos ayuda mucho!</string>
+    <string name="rate_dialog_ok">Calificar con 5 estrellas</string>
+    <string name="rate_dialog_later">Más tarde</string>
+    <string name="rate_dialog_never">No, gracias</string>
+</resources>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">XAUUSD Elite</string>
+
+    <!-- Main Screen & Waiting Screen -->
+    <string name="waiting_title">Waiting for the First Signal…</string>
+    <string name="waiting_message">Don\'t worry, everything is working correctly. When your first signal arrives, we will notify you with sound and vibration.</string>
+
+    <!-- Signal Item -->
+    <string name="signal_details_format">Entry: %1$s | TP: %2$s | SL: %3$s</string>
+    <string name="signal_result_format">%1$s: %2$s points</string>
+    <string name="copy_signal">Copy Signal</string>
+    <string name="signal_copied">Signal copied!</string>
+    <string name="entry">Entry</string>
+    <string name="take_profit">Take Profit</string>
+    <string name="stop_loss">Stop Loss</string>
+    <string name="signal_copy_format">🚨 SIGNAL %1$s %2$s\n📥 Entry: %3$s\n🎯 TP: %4$s\n🛑 SL: %5$s</string>
+    <string name="signal_title_format">%1$s · %2$s</string>
+    <string name="entry_label">Entry: </string>
+    <string name="tp_label">Take Profit: </string>
+    <string name="sl_label">Stop Loss: </string>
+
+    <string name="status_tp1">TP1 HIT</string>
+    <string name="status_tp2">TP2 HIT</string>
+    <string name="status_tp3">TP3 HIT</string>
+    <string name="status_sp">SP HIT</string>
+    <string name="status_closed">CLOSED</string>
+    <string name="profit_loss_label">Profit / Loss</string>
+
+    <!-- Notifications -->
+    <string name="notif_open_title">New Signal: %1$s %2$s</string>
+    <string name="notif_open_body">Entry: %1$s | TP: %2$s | SL: %3$s</string>
+    <string name="notif_close_title">Signal Closed: %1$s</string>
+    <string name="notif_close_body">Status: %1$s | Points: %2$s</string>
+    <string name="notif_system_alert">System Alert</string>
+
+    <!-- Menu Items -->
+    <string name="action_clear">Clear All</string>
+    <string name="action_share">Share App</string>
+    <string name="action_partners">Partners</string>
+    <string name="action_lucky">Get Premium Signals</string>
+    <string name="action_rate">Rate App</string>
+    <string name="action_language">Language</string>
+    <string name="action_support">Support the App (Ads)</string>
+
+    <!-- Share Intent -->
+    <string name="share_app_text">Check out this app!\n%1$s</string>
+    <string name="share_app_title">Share App Via</string>
+
+    <!-- Language Selector -->
+    <string name="dialog_select_language">Select Language</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="language_english">English</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+
+    <!-- Firebase (existing) -->
+    <string name="fcm_token_log">FCM Registration Token: %s</string>
+    <string name="subscribed_topic_success">Subscribed to signals topic</string>
+    <string name="subscribed_topic_fail">Subscription to signals topic failed</string>
+    <string name="default_notification_channel_name">Signals</string>
+    <string name="fcm_message_title">FCM Message</string>
+    <string name="desc_searching_signals">Searching for new trading signals</string>
+    <string name="premium_unlocked_message">Success! You will now receive premium signals along with our standard signals.</string>
+    <string name="premium_signal_title">Premium Signal</string>
+    <string name="premium_unlocking_status">Unlocking Premium Signals (%1$d/%2$d)...</string>
+    <string name="premium_unlocking_description">Please watch %1$d ads to receive premium signals directly in your app.</string>
+
+    <!-- Real-time Prices -->
+    <string name="price_buy">BUY</string>
+    <string name="price_sell">SELL</string>
+    <string name="price_high">High: %1$s</string>
+    <string name="price_low">Low: %1$s</string>
+    <string name="price_xau_name">Gold / US Dollar</string>
+    <string name="price_btc_name">Bitcoin / US Dollar</string>
+
+    <!-- Rate Dialog -->
+    <string name="rate_dialog_title">Enjoying XAUUSD Elite?</string>
+    <string name="rate_dialog_message">If you like our app, please rate it 5 stars on the Play Store. It helps us a lot!</string>
+    <string name="rate_dialog_ok">Rate 5 Stars</string>
+    <string name="rate_dialog_later">Later</string>
+    <string name="rate_dialog_never">No, thanks</string>
+
+    <!-- Tutorial Dialog -->
+    <string name="action_tutorial">How It Works &amp; Tutorial</string>
+    <string name="tutorial_title">How Signals &amp; Score Work</string>
+    <string name="tutorial_signals_header">📊 Trading Signals Guide</string>
+    <string name="tutorial_signals_desc">Signals arrive automatically from professional team traders. Each signal contains an Asset (e.g. XAUUSD), Action (BUY/SELL), Entry Price, Stop Loss (SL), and up to 5 Take Profit (TP) targets. As price hits each target, you receive live updates!</string>
+    <string name="tutorial_score_header">⭐ Reliability Score Guide</string>
+    <string name="tutorial_score_desc">The Score (0 to 100) is calculated dynamically by tracking the real historical performance (win rate) of each team trader in MetaTrader 5:\n\n• 90–100: ★ Excellent Quality\n• 75–89: ★ High Quality\n• 60–74: ★ Moderate Quality\n• &lt;60: Risky Quality</string>
+    <string name="tutorial_close">Got It</string>
+    <string name="trader_format">Trader: %s</string>
+</resources>

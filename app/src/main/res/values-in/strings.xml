@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">XAUUSD Elite</string>
+    <string name="waiting_title">Menunggu Sinyal Pertama…</string>
+    <string name="waiting_message">Jangan khawatir, semuanya berfungsi dengan benar. Ketika sinyal প্রথমa tiba, kami akan memberitahu Anda dengan suara dan getaran.</string>
+    <string name="signal_details_format">Masuk: %1$s | TP: %2$s | SL: %3$s</string>
+    <string name="signal_result_format">%1$s: %2$s poin</string>
+    <string name="copy_signal">Salin Sinyal</string>
+    <string name="signal_copied">Sinyal disalin!</string>
+    <string name="entry">Masuk</string>
+    <string name="take_profit">Take Profit</string>
+    <string name="stop_loss">Stop Loss</string>
+    <string name="signal_copy_format">🚨 SINYAL %1$s %2$s\n📥 Masuk: %3$s\n🎯 TP: %4$s\n🛑 SL: %5$s</string>
+    <string name="signal_title_format">%1$s · %2$s</string>
+    <string name="entry_label">Masuk: </string>
+    <string name="tp_label">Take Profit: </string>
+    <string name="sl_label">Stop Loss: </string>
+
+    <string name="status_tp1">TP1 TERCAPAI</string>
+    <string name="status_tp2">TP2 TERCAPAI</string>
+    <string name="status_tp3">TP3 TERCAPAI</string>
+    <string name="status_sp">SP TERCAPAI</string>
+    <string name="status_closed">DITUTUP</string>
+    <string name="profit_loss_label">Laba / Rugi</string>
+
+    <string name="action_clear">Bersihkan Semua</string>
+    <string name="action_share">Bagikan Aplikasi</string>
+    <string name="action_partners">Mitra</string>
+    <string name="action_lucky">Sinyal Premium</string>
+    <string name="action_rate">Beri Nilai Aplikasi</string>
+    <string name="action_language">Bahasa</string>
+    <string name="share_app_text">Lihat aplikasi ini!\n%1$s</string>
+    <string name="share_app_title">Bagikan Aplikasi Melalui</string>
+    <string name="dialog_select_language">Pilih Bahasa</string>
+    <string name="dialog_cancel">Batal</string>
+    <string name="language_english">English</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+
+    <!-- Real-time Prices -->
+    <string name="price_buy">BELI</string>
+    <string name="price_sell">JUAL</string>
+    <string name="price_high">Tertinggi: %1$s</string>
+    <string name="price_low">Terendah: %1$s</string>
+    <string name="price_xau_name">Emas / Dolar AS</string>
+    <string name="price_btc_name">Bitcoin / Dolar AS</string>
+
+    <!-- Rate Dialog -->
+    <string name="rate_dialog_title">Menikmati XAUUSD Elite?</string>
+    <string name="rate_dialog_message">Jika Anda menyukai aplikasi kami, silakan beri peringkat 5 bintang di Play Store. Ini sangat membantu kami!</string>
+    <string name="rate_dialog_ok">Beri 5 Bintang</string>
+    <string name="rate_dialog_later">Nanti</string>
+    <string name="rate_dialog_never">Tidak, terima kasih</string>
+</resources>

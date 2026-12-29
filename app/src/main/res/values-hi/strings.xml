@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">XAUUSD Elite</string>
+    <string name="waiting_title">पहले सिग्नल का इंतज़ार है…</string>
+    <string name="waiting_message">चिंता न करें, सब कुछ सही ढंग से काम कर रहा है। जब पहला सिग्नल आएगा, तो हम आपको ध्वनि और कंपन के साथ सूचित करेंगे।</string>
+    <string name="signal_details_format">प्रवेश: %1$s | टीपी: %2$s | एसएल: %3$s</string>
+    <string name="signal_result_format">%1$s: %2$s अंक</string>
+    <string name="copy_signal">सिग्नल कॉपी करें</string>
+    <string name="signal_copied">सिग्नल कॉपी हो गया!</string>
+    <string name="entry">प्रवेश</string>
+    <string name="take_profit">टेक प्रॉफिट</string>
+    <string name="stop_loss">स्टॉप लॉस</string>
+    <string name="signal_copy_format">🚨 सिग्नल %1$s %2$s\n📥 प्रवेश: %3$s\n🎯 टीपी: %4$s\n🛑 एसएल: %5$s</string>
+    <string name="signal_title_format">%1$s · %2$s</string>
+    <string name="entry_label">प्रवेश: </string>
+    <string name="tp_label">टेक प्रॉफिट: </string>
+    <string name="sl_label">स्टॉप लॉस: </string>
+
+    <string name="status_tp1">TP1 हिट</string>
+    <string name="status_tp2">TP2 हिट</string>
+    <string name="status_tp3">TP3 हिट</string>
+    <string name="status_sp">SP हिट</string>
+    <string name="status_closed">बंद</string>
+    <string name="profit_loss_label">लाभ / हानि</string>
+
+    <!-- Notifications -->
+    <string name="notif_open_title">नया सिग्नल: %1$s %2$s</string>
+    <string name="notif_open_body">प्रवेश: %1$s | टीपी: %2$s | एसएल: %3$s</string>
+    <string name="notif_close_title">सिग्नल बंद: %1$s</string>
+    <string name="notif_close_body">स्थिति: %1$s | अंक: %2$s</string>
+    <string name="notif_system_alert">सिस्टम चेतावनी</string>
+
+    <string name="action_clear">सभी साफ़ करें</string>
+    <string name="action_share">ऐप शेयर करें</string>
+    <string name="action_partners">पार्टनर्स</string>
+    <string name="action_lucky">प्रीमियम सिग्नल</string>
+    <string name="action_rate">ऐप रेट करें</string>
+    <string name="action_language">भाषा</string>
+    <string name="share_app_text">इस ऐप को देखें!\n%1$s</string>
+    <string name="share_app_title">ऐप शेयर करें</string>
+    <string name="dialog_select_language">भाषा चुनें</string>
+    <string name="dialog_cancel">रद्द करना</string>
+    <string name="language_english">English</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+
+    <!-- Real-time Prices -->
+    <string name="price_buy">खरीदें</string>
+    <string name="price_sell">बेचें</string>
+    <string name="price_high">अधिकतम: %1$s</string>
+    <string name="price_low">न्यूनतम: %1$s</string>
+    <string name="price_xau_name">गोल्ड / अमेरिकी डॉलर</string>
+    <string name="price_btc_name">बिटकॉइन / अमेरिकी डॉलर</string>
+
+    <!-- Rate Dialog -->
+    <string name="rate_dialog_title">XAUUSD Elite पसंद आ रहा है?</string>
+    <string name="rate_dialog_message">यदि आपको हमारा ऐप पसंद है, तो कृपया Play Store पर इसे 5 स्टार दें। यह हमारी बहुत मदद करता है!</string>
+    <string name="rate_dialog_ok">5 स्टार दें</string>
+    <string name="rate_dialog_later">बाद में</string>
+    <string name="rate_dialog_never">नहीं, धन्यवाद</string>
+</resources>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/row_language"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="16dp"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_language_item_unselected"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- Circular Flag Badge Icon -->
+    <FrameLayout
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:background="@drawable/bg_circle_flag"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/tv_flag_code"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            tools:text="EN" />
+    </FrameLayout>
+
+    <!-- Language Name -->
+    <TextView
+        android:id="@+id/tv_language_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="16dp"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        tools:text="English" />
+
+    <!-- Selection Radio Indicator -->
+    <RadioButton
+        android:id="@+id/radio_language"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="2dp"
+        android:clickable="false"
+        android:focusable="false"
+        android:buttonTint="#DDB719" />
+
+</LinearLayout>

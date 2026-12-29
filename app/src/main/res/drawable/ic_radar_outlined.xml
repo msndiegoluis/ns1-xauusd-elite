@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Três barras de crescimento (topo arredondado, base alinhada) -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="
+            M25,86 L25,68 Q25,64 29,64 L35,64 Q39,64 39,68 L39,86 Z
+            M47,86 L47,54 Q47,50 51,50 L57,50 Q61,50 61,54 L61,86 Z
+            M69,86 L69,40 Q69,36 73,36 L79,36 Q83,36 83,40 L83,86 Z" />
+
+    <!-- Linha da seta (tendência de alta suavizada) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="
+            M22,56
+            L40,34
+            L52,44
+            L82,18" />
+
+    <!-- Ponta da seta (triângulo alinhado à direção da linha) -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="
+            M94,8
+            L88,25
+            L76,11 Z" />
+
+</vector>

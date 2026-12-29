@@ -1,0 +1,10 @@
+<resources>
+    <!-- Estilo para o PopupMenu Arredondado (Material 3) -->
+    <style name="Widget.SignalFX.PopupMenu" parent="Widget.AppCompat.PopupMenu">
+        <item name="android:popupBackground">@drawable/menu_background_rounded</item>
+    </style>
+
+    <style name="Widget.SignalFX.ListPopupWindow" parent="Widget.AppCompat.ListPopupWindow">
+        <item name="android:popupBackground">@drawable/menu_background_rounded</item>
+    </style>
+</resources>

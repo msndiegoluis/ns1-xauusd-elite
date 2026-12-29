@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Barras douradas -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="
+        M14,72 H30 V94 H14 Z
+        M38,55 H54 V94 H38 Z
+        M62,38 H78 V94 H62 Z"/>
+
+    <!-- Seta dourada -->
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="
+        M13,61 L40,39
+        L53,46
+        L86,13
+        L95,22
+        L55,62
+        L42,55
+        L20,74 Z"/>
+
+    <!-- Base -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M10,98 H98 V102 H10 Z"/>
+
+</vector>
