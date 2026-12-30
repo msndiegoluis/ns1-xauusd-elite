@@ -13,16 +13,29 @@ android {
         applicationId = "com.ns1.xauelite"
         minSdk = 24
         targetSdk = 36
-        versionCode = 6
-        versionName = "0.0.06"
+        versionCode = 5
+        versionName = "0.0.05"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    signingConfigs {
+        create("release") {
+            // Keystore NS1 de upload: chave RSA original (~/Documentos/ns1) + certificado de upload da Play
+            storeFile = file(System.getProperty("user.home") + "/.ns1/ns1-upload.p12")
+            storePassword = System.getenv("NS1_KEYSTORE_PW")
+                ?: File(System.getProperty("user.home"), ".ns1/keystore.pw").takeIf { it.exists() }?.readText()?.trim()
+            keyAlias = "ns1"
+            keyPassword = storePassword
+            storeType = "PKCS12"
+        }
     }
 
     buildTypes {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
+            signingConfig = signingConfigs.getByName("release")
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
